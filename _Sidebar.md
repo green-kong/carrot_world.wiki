@@ -1,2 +1,53 @@
+## Team
+- [업무분담](https://github.com/green-kong/carrot_world/wiki/%EC%97%85%EB%AC%B4%EB%B6%84%EB%8B%B4)
+- [API 설계](https://github.com/green-kong/carrot_world/wiki/API-%EC%84%A4%EA%B3%84)
+- [DB Schema](https://github.com/green-kong/carrot_world/wiki/DB-Schema)
+- [변수정리](https://github.com/green-kong/carrot_world/wiki/%EB%B3%80%EC%88%98%EC%A0%95%EB%A6%AC)
+
+## Rules
+- [Coding-convention](https://github.com/green-kong/carrot_world/wiki/Coding-convention)
+- [Commit-convention](https://github.com/green-kong/carrot_world/wiki/Commit-convention)
+- [PR-convention](https://github.com/green-kong/carrot_world/wiki/PR-convention)
+
 ## Daily Log
+<details>
+<summary>
+Week 1
+</summary>
+<div markdown="1">
+
 - [0322(화)](https://github.com/green-kong/carrot_world/wiki/0322(%ED%99%94))
+- [0323(수)]()
+- [0324(목)]()
+- [0325(금)]()
+
+</div>
+</details>
+
+<details>
+<summary>Week 2</summary>
+<div markdown="1">
+
+- [0328(월)]()
+- [0329(화)]()
+- [0330(수)]()
+- [0331(목)]()
+- [0401(금)]()
+
+</div>
+</details>
+
+<details>
+<summary>Week 2</summary>
+<div markdown="1">
+
+- [0402(월)]()
+- [0403(화)]()
+- [0404(수)]()
+- [0405(목)]()
+- [0406(금)]()
+
+</div>
+</details>
+
+
