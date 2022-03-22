@@ -9,7 +9,7 @@
 - [Commit-convention](https://github.com/green-kong/carrot_world/wiki/Commit-convention)
 - [PR-convention](https://github.com/green-kong/carrot_world/wiki/PR-convention)
 
-## Daily Log
+## Daily 4F Log
 <details>
 <summary>
 Week 1
