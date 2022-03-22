@@ -1,15 +1,15 @@
-## 👫Team
-- [🤝업무분담](https://github.com/green-kong/carrot_world/wiki/%EC%97%85%EB%AC%B4%EB%B6%84%EB%8B%B4)
-- [🛠API 설계](https://github.com/green-kong/carrot_world/wiki/API-%EC%84%A4%EA%B3%84)
-- [💾DB Schema](https://github.com/green-kong/carrot_world/wiki/DB-Schema)
-- [📝변수정리](https://github.com/green-kong/carrot_world/wiki/%EB%B3%80%EC%88%98%EC%A0%95%EB%A6%AC)
+## 👫 Team
+- [🤝 업무분담](https://github.com/green-kong/carrot_world/wiki/%EC%97%85%EB%AC%B4%EB%B6%84%EB%8B%B4)
+- [🛠 API 설계](https://github.com/green-kong/carrot_world/wiki/API-%EC%84%A4%EA%B3%84)
+- [💾 DB Schema](https://github.com/green-kong/carrot_world/wiki/DB-Schema)
+- [📝 변수정리](https://github.com/green-kong/carrot_world/wiki/%EB%B3%80%EC%88%98%EC%A0%95%EB%A6%AC)
 
-## 📚Rules
-- [📕Coding-convention](https://github.com/green-kong/carrot_world/wiki/Coding-convention)
-- [📒Commit-convention](https://github.com/green-kong/carrot_world/wiki/Commit-convention)
-- [📘PR-convention](https://github.com/green-kong/carrot_world/wiki/PR-convention)
+## 📚 Rules
+- [📕 Coding-convention](https://github.com/green-kong/carrot_world/wiki/Coding-convention)
+- [📒 Commit-convention](https://github.com/green-kong/carrot_world/wiki/Commit-convention)
+- [📘 PR-convention](https://github.com/green-kong/carrot_world/wiki/PR-convention)
 
-## 👣Daily 4F Log
+## 👣 Daily 4F Log
 <details>
 <summary>
 Week 1
