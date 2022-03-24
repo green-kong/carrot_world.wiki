@@ -3,7 +3,7 @@
 - [🛠 API 설계](https://github.com/green-kong/carrot_world/wiki/API-%EC%84%A4%EA%B3%84)
 - [💾 DB Schema](https://github.com/green-kong/carrot_world/wiki/DB-Schema)
 - [📝 변수정리](https://github.com/green-kong/carrot_world/wiki/%EB%B3%80%EC%88%98%EC%A0%95%EB%A6%AC)
-- [💡 Tech stack]()
+- [💡 Tech stack](https://github.com/green-kong/carrot_world/wiki/Tech-Stack)
 
 ## 📚 Rules
 - [📕 Coding-convention](https://github.com/green-kong/carrot_world/wiki/Coding-convention)
