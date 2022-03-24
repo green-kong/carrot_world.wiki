@@ -19,7 +19,7 @@ Week 1
 
 - [0322(화)](https://github.com/green-kong/carrot_world/wiki/0322(%ED%99%94))
 - [0323(수)](https://github.com/green-kong/carrot_world/wiki/0323(%EC%88%98))
-- [0324(목)]()
+- [0324(목)](https://github.com/green-kong/carrot_world/wiki/0324(%EB%AA%A9))
 - [0325(금)]()
 
 </div>
