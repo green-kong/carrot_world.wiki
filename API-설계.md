@@ -87,31 +87,9 @@
 
 #### home
 
-- :4000/api/home/ -> 찜많은 순 데이터 8개, 카테고리별로 4개씩
+- :4000/api/home/ -> 경매 랜덤 8개, 일반거래 찜 많은순 8개
 
-- :4000/api/home/sell -> 중고거래 전체 목록 최근등록순으로 순으로 처음에는 20개
-
-- :4000/api/home/sell/clo -> 중고거래 의류 목록 20개
-
-- :4000/api/home/sell/acc -> 중고거래 잡화 목록 20개
-
-- :4000/api/home/sell/fur -> 중고거래 가구 목록 20개
-
-- :4000/api/home/sell/elc -> 중고거래 가전 목록 20개
-
-- :4000/api/home/sell/pet -> 중고거래 반려동물용품 목록 20개
-
-- :4000/api/home/auc -> 경매 전체 목록 최근등록순으로 순으로 처음에는 20개
-
-- :4000/api/home/auc/clo -> 경매 의류 목록 20개
-
-- :4000/api/home/auc/acc -> 경매 잡화 목록 20개
-
-- :4000/api/home/auc/fur -> 경매 가구 목록 20개
-
-- :4000/api/home/auc/elc -> 경매 가전 목록 20개
-
-- :4000/api/home/auc/pet -> 경매 반려동물용품 목록 20개
+- :4000/api/home/list -> req.body 로 넘어오는 값 확인하고 해당 데이터 넘김
 
 - :4000/api/home/write -> 거래등록
 
