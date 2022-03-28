@@ -93,6 +93,8 @@
 
 - :4000/api/home/write -> 거래등록
 
+- :4000/api/home/search -> 검색
+
 #### admin
 
 - :4000/api/admin/login -> 관리자 로그인
