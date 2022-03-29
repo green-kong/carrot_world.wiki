@@ -95,6 +95,8 @@
 
 - :4000/api/home/search -> 검색
 
+- :4000/api/home/view -> 해당하는 게시글 보여주기
+
 #### admin
 
 - :4000/api/admin/login -> 관리자 로그인
