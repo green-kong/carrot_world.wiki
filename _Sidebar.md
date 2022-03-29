@@ -32,8 +32,8 @@ Week 1
 - [0328(월)](https://github.com/green-kong/carrot_world/wiki/0328(%EA%B8%88))
 - [0329(화)](https://github.com/green-kong/carrot_world/wiki/0329(%ED%99%94))
 - [0330(수)](https://github.com/green-kong/carrot_world/wiki/0330(%EC%88%98))
-- [0331(목)]()
-- [0401(금)]()
+- [0331(목)](https://github.com/green-kong/carrot_world/wiki/0331(%EB%AA%A9))
+- [0401(금)](https://github.com/green-kong/carrot_world/wiki/0401(%EA%B8%88))
 
 </div>
 </details>
@@ -42,9 +42,9 @@ Week 1
 <summary>Week 3</summary>
 <div markdown="1">
 
-- [0404(월)]()
-- [0405(화)]()
-- [0406(수)]()
+- [0404(월)](https://github.com/green-kong/carrot_world/wiki/0404(%EC%9B%94))
+- [0405(화)](https://github.com/green-kong/carrot_world/wiki/0405(%ED%99%94))
+- [0406(수)](https://github.com/green-kong/carrot_world/wiki/0406(%EC%88%98))
 - [0407(목)]()
 - [0408(금)]()
 
