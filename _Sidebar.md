@@ -30,7 +30,7 @@ Week 1
 <div markdown="1">
 
 - [0328(월)](https://github.com/green-kong/carrot_world/wiki/0328(%EA%B8%88))
-- [0329(화)]()
+- [0329(화)](https://github.com/green-kong/carrot_world/wiki/0329(%ED%99%94))
 - [0330(수)]()
 - [0331(목)]()
 - [0401(금)]()
