@@ -45,7 +45,7 @@ Week 1
 - [0404(월)](https://github.com/green-kong/carrot_world/wiki/0404(%EC%9B%94))
 - [0405(화)](https://github.com/green-kong/carrot_world/wiki/0405(%ED%99%94))
 - [0406(수)](https://github.com/green-kong/carrot_world/wiki/0406(%EC%88%98))
-- [0407(목)]()
+- [0407(목)](https://github.com/green-kong/carrot_world/wiki/0407(%EB%AA%A9))
 - [0408(금)]()
 
 </div>
