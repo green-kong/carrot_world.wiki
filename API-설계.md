@@ -15,13 +15,15 @@
   4. 상단헤더 -> 검색기능(axios)
   5. 판매물품 등록(sel/opt 경매로 || 일반거래)
 
+- :3000/home/write 판매물품 등록
+
 #### user
 
 - :3000/user/profile 내가 올린 게시글, 내 글 보기, 댓글 수, 찜 목록,( 정보수정 또는 회원탈퇴 )
 
-- :3000/user/board/edit -> 내 글 수정 페이지
+- :3000/user/profile/edit 회원정보 수정
 
-- :3000/user/update 정보수정, 회원탈퇴
+- :3000/user/logout 로그아웃
 
 #### chat
 
@@ -39,19 +41,21 @@
 
 - :3000/qa/edit -> 1:1 문의글 수정
 
-- :3000/admin -> 관리자 로그인페이지
+#### admin
+
+- :3000/admin/login -> 관리자 로그인페이지
+
+- :3000/admin/statistics -> 관리자 통계 페이지
 
 - :3000/admin/user -> 관리자 회원관리 페이지
 
-- :3000/admin/board -> 관리자 전체 게시글 페이지(select/option 카테고리별 볼수잇게끔)
+- :3000/admin/userprofile -> 관리자 회원정보 수정 페이지
 
-- :3000/admin/board/sell -> 관리자 중고거래 게시글 페이지
+- :3000/admin/sell -> 관리자 중고거래 게시물 관리 페이지
 
-- :3000/admin/board/auction -> 관리자 경매 게시글 페이지
+- :3000/admin/auction -> 관리자 경매 게시글 페이지
 
-- :3000/admin/category -> 관리자 카테고리 추가/수정/삭제 페이지
-
-- :3000/admin/statistic -> 관리자 통계 페이지
+- :3000/admin/qa -> 관리자 1:1 문의글 관리 페이지
 
 
 </div>
@@ -67,52 +71,104 @@
 
 - :4000/api/user/login -> 로그인
 
-- :4000/api/user/logout -> 로그아웃
+- :4000/api/user/auth -> 인증 성공한 유저 정보 프론트에 전달
 
 - :4000/api/user/join -> 회원가입
 
-- :4000/api/user/kakao -> 카카오로그인
-
-- :4000/api/user/naver -> 네이버로그인
-
-- :4000/api/user/google -> 구글로그인
-
-- :4000/api/user/update -> 회원정보수정
-
 - :4000/api/user/quit -> 회원탈퇴
 
-- :4000/api/user/board/edit -> 내 글 수정
+- :4000/api/user/idCheck -> id 중복 체크 
 
-- :4000/api/user/board/delete -> 내 글 삭제
+- :4000/api/user/profile/check -> 회원정보 상단 메뉴 필요 정보 전달
+
+- :4000/api/user/profile/edit -> 회원정보 수정
+
+- :4000/api/user/profile/sell -> 내 정보보기 하단 메뉴 중 중고거래 클릭 시 해당사용자의 중고거래 등록 게시글 리스트
+
+- :4000/api/user/profile/auction -> 내 정보보기 하단 메뉴 중 경매 클릭 시 해당사용자의 경매 등록 게시글 리스트
+
+- :4000/api/user/profile/likes -> 내 정보보기 하단 메뉴 중 찜목록 클릭시 해당사용자가 찜 누른 게시글 리스트
+
+- :4000/api/user/profile/qa -> 내 정보보기 하단 메뉴 중 1:1문의글 클릭 시 해당사용자의 1:1문의글 게시글 리스트
 
 #### home
 
 - :4000/api/home/ -> 경매 랜덤 8개, 일반거래 찜 많은순 8개
 
-- :4000/api/home/list -> req.body 로 넘어오는 값 확인하고 해당 데이터 넘김
+- :4000/api/home/list -> 카테고리 클릭 시 해당 카테고리에 등록 된 게시글 리스트
 
-- :4000/api/home/write -> 거래등록
+- :4000/api/home/write -> 경매등록인지 중고등록인지 확인 후 맞는 테이블에 데이터 등록
 
-- :4000/api/home/search -> 검색
+- :4000/api/home/search -> 입력된 내용 검색 후 일치하는 데이터 전달
 
-- :4000/api/home/view -> 해당하는 게시글 보여주기
+- :4000/api/home/view -> 해당하는 게시글 보여주기 및 해당 게시글에 등록되어 있는 태그와 일치하는 게시물 랜덤으로 5개 전달
+
+- :4000/api/home/tag -> 해당 태그가 들어가는 게시물 리스트 전달
+
+- :4000/api/home/like -> 뷰페이지에서 찜 클릭시 동작 찜 카운트 올라가고/해당 게시글 올린 판매자 포인트 +3
+
+- :4000/api/home/category -> 카테고리 리스트 전달
+
+- :4000/api/home/chat -> 1:1 대화 클릭시 해당 사용자와 채팅이력 확인후 없으면 생성 후 전달 있으면 기존 데이터 전달
+
+- :4000/api/home/edit -> 해당 게시물 내용 변경
+
+- :4000/api/home/del -> 해당게시물 삭제
+
+#### auth
+
+- :4000/api/auth/kakao -> kakao 로그인
+
+- :4000/api/auth/naver -> naver 로그인
+
+- :4000/api/auth/google -> google 로그인
+
+- :4000/api/auth/kakao/callback -> kakao 로그인 후 처리
+
+- :4000/api/auth/naver/callback -> kakao 로그인 후 처리
+
+- :4000/api/auth/google/callback -> kakao 로그인 후 처리
+
+#### chat
+
+- :4000/api/chat -> 로그인 된 사용자가 속해있는 채팅방 리스트 전달
+
+- :4000/api/chat/renderchat -> 해당 채팅방의 채팅로그 전달
+
+#### statistics
+
+- :4000/api/statistics/graph -> chart.js 에 들어갈 카테고리별 판매율 백분률 전달
+
+- :4000/api/statistics/main -> 그래프를 제외한 나머지 통계 내용
 
 #### admin
 
 - :4000/api/admin/login -> 관리자 로그인
 
-- :4000/api/admin/statistic ->
+- :4000/api/admin/auth -> 관리자 로그인 인증
 
-  1. 카테고리별 활성도
-  2. 게시물이 제일 많은 카테고리
-  3. 게시물을 제일 많이 등록한 회원
-  4. 거래완료가 가장 많은 회원
-  5. 포인트 가장 많은 회원
+- :4000/api/admin/sell -> 전체 중고거래 게시글 리스트
 
-- :4000/api/admin/board -> 전체 게시글 목록
-  => 카테고리 별 게시글 목록은 /api/home 사용
+- :4000/api/admin/sellDel -> 해당 게시글 삭제
 
-- :4000/api/admin/user -> 전체 유저 목록
+- :4000/api/admin/auction -> 전체 경매거래 게시글 리스트
+
+- :4000/api/admin/auDel -> 해당 게시글 삭제
+
+- :4000/api/admin/user -> 전체 회원정보 리스트
+
+- :4000/api/admin/userProfile -> 해당 회원 정보 전달
+
+- :4000/api/admin/userEdit -> 해당 회원 정보 수정
+
+- :4000/api/admin/createCat -> 카테고리 생성
+
+- :4000/api/admin/delCat -> 카테고리 삭제
+
+- :4000/api/admin/editCat -> 카테고리 이름 변경
+
+- :4000/api/admin/changeCat -> 해당 카테고리의 게시글 다른 카테고리로 일괄 이동
+
 
 #### qa
 
@@ -120,7 +176,9 @@
 
 - :4000/api/qa/write -> 1:1 문의글 작성
 
-- :4000/api/qa/edit -> 1:1 문의글 수정
+- :4000/api/qa/edit -> 1:1 문의글 수정 페이지 해당 게시글의 데이터 전달
+
+- :4000/api/qa/editPost -> 해당 문의글 내용 수정
 
 - :4000/api/qa/delete -> 1:1 문의글 삭제
 
